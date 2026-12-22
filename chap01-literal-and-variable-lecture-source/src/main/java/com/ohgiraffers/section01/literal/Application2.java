@@ -1,4 +1,4 @@
-package com.ohgiraffers.scetion01.literal;
+package com.ohgiraffers.section01.literal;
 
 public class Application2 {
     // psvm : main 메소드 자동 완성

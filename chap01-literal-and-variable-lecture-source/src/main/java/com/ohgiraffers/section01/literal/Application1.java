@@ -1,4 +1,4 @@
-package com.ohgiraffers.scetion01.literal;
+package com.ohgiraffers.section01.literal;
 // package == folder == directory
 // 현재 클래스의 패키지 위치를 명시
 

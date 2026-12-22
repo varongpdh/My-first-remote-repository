@@ -1,4 +1,4 @@
-package com.ohgiraffers.scection04.overflow;
+package com.ohgiraffers.section04.overflow;
 
 public class application1 {
     public static void main(String[] args) {

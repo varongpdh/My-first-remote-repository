@@ -1,4 +1,4 @@
-package com.ohgiraffers.scetion02.variable;
+package com.ohgiraffers.section02.variable;
 
 public class Application2 {
 
