@@ -14,8 +14,8 @@ public class Application5 {
         System.out.println(application5.plus(1, 2));
 
         /* static 메서드 호출*/
-        System.out.println( minus(5,3));
-        System.out.println( application5.minus(5,3));
+        System.out.println(minus(5, 3));
+        System.out.println(application5.minus(5, 3));
 
 
     }

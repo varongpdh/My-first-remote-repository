@@ -4,9 +4,8 @@ public class Application1 {
 
     // method == 기능, 동작
 
-
     // main() method : java 프로그램 실행 시 제일 먼저 찾아서 호출하는 메소드
-    // -> 호출되면 {} 지정된 동작(코드} 수행
+    // -> 호출되면 {} 지정된 동작(코드) 수행
 
     public static void main(String[] args) {
 
